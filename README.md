@@ -11,7 +11,17 @@ It talks to the **Odoo JSON-2 API** (Odoo 19 and later) of your own instance. No
 
 📖 **Documentation**: [traficora.com/integraciones/n8n](https://traficora.com/integraciones/n8n)
 
-[Installation](#installation) · [Credentials](#credentials) · [Operations](#operations) · [Trigger](#trigger) · [Compatibility](#compatibility) · [Usage](#usage) · [Resources](#resources)
+[About Traficora](#about-traficora) · [Installation](#installation) · [Credentials](#credentials) · [Operations](#operations) · [Trigger](#trigger) · [Compatibility](#compatibility) · [Usage](#usage) · [Resources](#resources)
+
+## About Traficora
+
+Traficora is a TMS + ERP for road haulage companies: dispatch, drivers, workshop, invoicing and accounting in a single platform, built on Odoo. It is made by Francodesystems, in Polinyà (Barcelona, Spain). The website is in Spanish:
+
+- [Transport management software](https://traficora.com/software-gestion-transporte): what the product does and who it is for.
+- [Modules](https://traficora.com/modulos): dispatch planning, driver app, digital DeCA and eCMR, workshop, invoicing and accounting.
+- [Pricing](https://traficora.com/precios): from €79 per month with 3 trucks, billed yearly, VAT not included.
+- [The DeCA, explained](https://traficora.com/normativa/deca): the digital control document that has been mandatory for road freight in Spain since 5 October 2026.
+- [Free 21-day demo](https://traficora.com/demo): a sample company to try everything, no card needed.
 
 ## Installation
 
